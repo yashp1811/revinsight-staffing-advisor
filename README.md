@@ -19,7 +19,7 @@ much they personally ring up.
 - `pandas` and `numpy`:
 
 ```bash
-pip install pandas numpy
+pip install -r requirements.txt
 ```
 
 ## How to run
@@ -83,3 +83,7 @@ Month, Sales, sale sp1, sale sp2, ...
   recommendation as "drop **and monitor** peak-hour coverage," not "cut blindly."
 - Assumes the cost inputs (salary, commission, margin rate) are in the same units as
   `Sales`.
+
+## License
+
+The code is available under the [MIT License](LICENSE). `data.csv` is the sample dataset supplied with the exercise and is not covered by it.
